@@ -102,3 +102,10 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
